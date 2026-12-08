@@ -7,11 +7,11 @@ construído em casa como parte da minha transição para pentest/AppSec.
 
 | Lab | Objetivo |
 |---|---|---|
-| [Lab 01 - Wazuh + Suricata](https://github.com/douglasrod03/labs/wiki/Lab-01-%E2%80%90-Wazuh-Suricata) | Monitoramento e análise de logs (SOC central) |
-| [Lab 02 - DDoS](https://github.com/douglasrod03/labs/wiki/Lab-02-%E2%80%90-DDoS) | Simulação de ataque e defesa |
-| [Lab 03 - Rede local](https://github.com/douglasrod03/labs/wiki/Lab-03-%E2%80%90-Rede-local) | Segmentação de rede doméstica com MikroTik |
-| [Labs 04 - Monitoramento de servidor](https://github.com/douglasrod03/labs/wiki/Labs-04-%E2%80%90-Monitoramento-Servidor) | Observabilidade de servidor real |
-| [Labs 05 - Burp pentest](https://github.com/douglasrod03/labs/wiki/Labs-05-%E2%80%90-Burp-pentest) | Varredura de vulnerabilidades em alvos autorizados |
+| [Lab 01 - Wazuh + Suricata](link) | Monitoramento e análise de logs (SOC central) |
+| [Lab 02 - DDoS](link) | Simulação de ataque e defesa |
+| [Lab 03 - Rede local](link) | Segmentação de rede doméstica com MikroTik |
+| [Labs 04 - Monitoramento de servidor](link) | Observabilidade de servidor real |
+| [Labs 05 - Burp pentest](link) | Varredura de vulnerabilidades em alvos autorizados |
 
 ## Stack
 
