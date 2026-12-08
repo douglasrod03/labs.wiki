@@ -6,7 +6,7 @@ construído em casa como parte da minha transição para pentest/AppSec.
 ## Labs
 
 | Lab | Objetivo |
-|---|---|---|
+|---|---|
 | [Lab 01 - Wazuh + Suricata](link) | Monitoramento e análise de logs (SOC central) |
 | [Lab 02 - DDoS](link) | Simulação de ataque e defesa |
 | [Lab 03 - Rede local](link) | Segmentação de rede doméstica com MikroTik |
