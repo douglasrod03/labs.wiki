@@ -5,7 +5,7 @@ construído em casa como parte da minha transição para pentest/AppSec.
 
 ## Labs
 
-| Lab | Objetivo | Status |
+| Lab | Objetivo
 |---|---|---|
 | [Lab 01 - Wazuh + Suricata](https://github.com/douglasrod03/labs/wiki/Lab-01-%E2%80%90-Wazuh-Suricata) | Monitoramento e análise de logs (SOC central)
 | [Lab 02 - DDoS](https://github.com/douglasrod03/labs/wiki/Lab-02-%E2%80%90-DDoS) | Simulação de ataque e defesa
